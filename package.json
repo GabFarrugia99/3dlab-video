@@ -1,0 +1,15 @@
+{
+  "name": "3dlab-video",
+  "version": "1.0.0",
+  "description": "3D Lab Product Video Generator",
+  "scripts": {
+    "start": "remotion preview",
+    "build": "remotion render src/index.tsx ProductShowcase out/video.mp4",
+    "upgrade": "remotion upgrade"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.0",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0"
+  }
+}
